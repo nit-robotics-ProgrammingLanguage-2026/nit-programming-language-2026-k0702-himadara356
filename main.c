@@ -13,5 +13,5 @@ int main(void)
 int func3(int a, int b)
 {
     /* TODO: a と b の差の絶対値を返す */
-    return ads(a-b);
+    return abs(a-b);
 }
